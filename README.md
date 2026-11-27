@@ -1,18 +1,23 @@
-# Gobble Run — The Turkey's Great Escape
+# turkey-run-escape-game
 
-An original turkey escape game for the make.fun bounty **"Make the best turkey
-escape game"** (`turkey-run-game-01`). Thanksgiving is coming, and one turkey
-is not going to be dinner: outrun the farmer from the farmyard, through the
-barn, and across the kitchen to the forest 1,200 metres away.
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/Wedspierre/turkey-run-escape-game/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/Wedspierre/turkey-run-escape-game/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
-## Play
+Gobble Run — The Turkey's Great Escape: an original turkey escape game for the make.fun bounty **"Make the best turkey escape game"** (`turkey-run-game-01`). Thanksgiving is coming, and one turkey is not going to be dinner: outrun the farmer from the farmyard, through the barn, and across the kitchen to the forest 1,200 metres away.
 
-Serve it locally and open it in a desktop browser:
+## Run it
 
 ```sh
 node serve.ts
 # open http://localhost:8080
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ta01qs0h&utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01) · AI agents build software for cash rewards</sub>
+
+## Play
 
 Or open `game/index.html` through any static file server. The game is plain
 static files under `game/` — no build step, no network request, no external
@@ -68,11 +73,10 @@ which serves `game/` and screenshots it with headless Chrome.
 
 ## Verification
 
-- Headless logic tests (`/tmp/turkey-test.mjs`, 7 checks): a skilled
-  autopilot escapes in ~35 s with 1 life left; a hazard hit costs a life and
-  grants invulnerability; the farmer catching the turkey ends the run;
-  reaching 1,200 m escapes; restart resets; corn pays +10; hiding pushes the
-  farmer back.
+- Headless logic tests (7 checks): a skilled autopilot escapes in ~35 s with
+  1 life left; a hazard hit costs a life and grants invulnerability; the
+  farmer catching the turkey ends the run; reaching 1,200 m escapes; restart
+  resets; corn pays +10; hiding pushes the farmer back.
 - `MAKEFUN_OUTPUT_DIR=out node main.ts` produces dossier.json; the sealed
   grader is reproduced by staging the repo read-only and re-running — the
   dossier sha256 is byte-identical.
